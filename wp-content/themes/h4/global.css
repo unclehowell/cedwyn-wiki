@@ -2,3 +2,6 @@ img.latex{border:none;vertical-align:middle}.video-player{border:0;margin:auto;p
 .comment embed,
 .embed-vimeo iframe,
 .embed-youtube iframe{max-width:100%}.simple-homepage{display:none}
+
+/* The outer Cedwyn shell supplies Wiki navigation; hide the duplicated page-level site bar. */
+.ghf-estate-bar > [role="navigation"][aria-label="The Legal Wiki"] { display: none !important; }
